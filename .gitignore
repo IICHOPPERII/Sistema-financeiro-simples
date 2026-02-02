@@ -1,0 +1,103 @@
+# Arquivos de ambiente e configuração sensível
+.env
+.env.backup
+.env.production
+.env.local
+.env.*.local
+*.env
+
+# Arquivos de log
+*.log
+storage/logs/*.log
+storage/logs/*.txt
+
+# Arquivos de cache
+.phpunit.result.cache
+/.phpunit.cache
+/bootstrap/cache/*
+!bootstrap/cache/.gitignore
+/storage/framework/cache/*
+!storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!storage/framework/sessions/.gitignore
+/storage/framework/testing/*
+!storage/framework/testing/.gitignore
+/storage/framework/views/*
+!storage/framework/views/.gitignore
+
+# Arquivos de storage
+/storage/app/*
+!storage/app/.gitignore
+/storage/app/public/*
+!storage/app/public/.gitignore
+/storage/*.key
+/storage/pail
+
+# Dependências
+/vendor
+/node_modules
+/yarn.lock
+
+# Arquivos de build
+/public/build
+/public/hot
+/public/storage
+/public/mix-manifest.json
+
+# Arquivos de IDE e editores
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.phpactor.json
+*.swp
+*.swo
+*~
+
+# Arquivos de sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Windows específico
+$RECYCLE.BIN/
+*.stackdump
+
+# Arquivos de teste
+/.phpunit.cache
+/phpunit.xml.bak
+.phpunit.result.cache
+
+# Arquivos de configuração local
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+
+# Arquivos de banco de dados (SQLite)
+*.sqlite
+*.sqlite3
+*.db
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Arquivos de backup
+*.backup
+*.old
+
+# Arquivos de configuração do Herd (se usar)
+/.herd
